@@ -15,7 +15,7 @@ jobs:
       - name: Empacotar
         shell: pwsh
         run: Compress-Archive publish/* "leap-${{ github.ref_name }}-win-x64.zip"
-      - uses: softprops/action-gh-release@v2
+      - uses: softprops/action-gh-release@v3
         with:
           files: leap-*.zip
           generate_release_notes: true
